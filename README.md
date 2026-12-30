@@ -3,8 +3,9 @@
 Project ID: MP-06.3  
 Project Domain: NLP | LLM | Trustworthy AI | Data Science  
 Project Level: L2–L3  
-Student: Sejal Shinde  
-University: Sanjivani University
+Student: Sejal Dinesh Shinde  
+PRN: 2124UDSM1029
+Dept: TY AIDS A 
 
 ## 1. Problem Statement
 
